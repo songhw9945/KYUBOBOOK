@@ -1,0 +1,65 @@
+## ─────────────────────────────────────────────
+##  Visual Studio / MFC (C++)
+## ─────────────────────────────────────────────
+
+# 빌드 산출물 (Build results)
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio 캐시 / 사용자 설정 (User-specific files)
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# 빌드 중간 산출물
+*.obj
+*.pdb
+*.idb
+*.ilk
+*.exp
+*.lib
+*.exe
+*.dll
+*.tlog
+*.lastbuildstate
+*.ipch
+*.aps
+*.ncb
+*.sdf
+*.opensdf
+*.cachefile
+*.VC.db
+*.VC.opendb
+
+# MFC 자동 생성
+ipch/
+
+## ─────────────────────────────────────────────
+##  보안 — DB 접속 정보 (절대 커밋 금지)
+## ─────────────────────────────────────────────
+db_config.ini
+*_secret.*
+*.local.config
+appsettings.local.json
+
+## ─────────────────────────────────────────────
+##  기타 (Misc)
+## ─────────────────────────────────────────────
+*.log
+Thumbs.db
+.DS_Store
